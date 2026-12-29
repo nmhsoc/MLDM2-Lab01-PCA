@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.docx
+*.pdf
+tempCodeRunnerFile.ipynb
+datasets/*
+!datasets/README.md
+*.ipynb
+outputs/transformed/
