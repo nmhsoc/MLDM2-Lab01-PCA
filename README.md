@@ -1,5 +1,23 @@
 # MLDM II · Lab 01 | Manufacturing defects
 
+## Project Structure
+
+```text
+MLDM2-Lab01-PCA/
+├── datasets/          # Dataset sources and download instructions
+├── src/               # Python scripts for each lab task
+├── outputs/
+│   ├── figures/       # Boxplots, heatmaps and PCA visualizations
+│   ├── tables/        # Statistical results and PCA calculations
+│   └── transformed/   # Standardized data and PCA scores (local only)
+├── run_all.py         # Runs all analysis scripts in order
+├── requirements.txt   # Python dependencies
+├── .gitignore
+└── README.md
+```
+
+Each output folder groups files by lab section. Running the analysis creates `outputs/transformed/` locally. Git excludes this folder and the original CSV files.
+
 ## Run the analysis
 
 Follow [the dataset instructions](datasets/README.md), then run these commands from Lab01.
