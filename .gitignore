@@ -9,3 +9,5 @@ datasets/*
 !datasets/README.md
 *.ipynb
 outputs/transformed/
+!Lab01_22BI13173_report.docx
+!Lab01_22BI13173_report.pdf

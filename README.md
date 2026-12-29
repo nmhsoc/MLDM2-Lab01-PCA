@@ -1,5 +1,7 @@
 # MLDM II · Lab 01 | Manufacturing defects
 
+[Read the report (PDF)](Lab01_22BI13173_report.pdf) · [Word document](Lab01_22BI13173_report.docx)
+
 ## Project Structure
 
 ```text
@@ -10,6 +12,8 @@ MLDM2-Lab01-PCA/
 │   ├── figures/       # Boxplots, heatmaps and PCA visualizations
 │   ├── tables/        # Statistical results and PCA calculations
 │   └── transformed/   # Standardized data and PCA scores (local only)
+├── Lab01_22BI13173_report.pdf
+├── Lab01_22BI13173_report.docx
 ├── run_all.py         # Runs all analysis scripts in order
 ├── requirements.txt   # Python dependencies
 ├── .gitignore
